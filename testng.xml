@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.9.4.dtd">
+
+<suite name="OpenCart Test Suite" verbose="1">
+
+    <test name="Home Tests">
+        <classes>
+            <class name="tests.HomeTest"/>
+        </classes>
+    </test>
+
+    <test name="Search Tests">
+        <classes>
+            <class name="tests.SearchTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Register Tests">
+        <classes>
+            <class name="tests.RegisterTest"/>
+        </classes>
+    </test>
+
+    <test name="Product and Cart Tests">
+        <classes>
+            <class name="tests.ProductCartTest"/>
+        </classes>
+    </test>
+
+</suite>
